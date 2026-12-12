@@ -1,3 +1,5 @@
+> **This site has moved.** `icse-resources.pages.dev` now answers every path with a 301 redirect to **[lambda-prep.pages.dev](https://lambda-prep.pages.dev/)**, which carries this Drive catalogue alongside ICSE 9 and ISC 11–12. This repository is kept as an archive.
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04120f,55:0d3b33,100:14b8a6&height=235&section=header&text=ICSE%20Resources&fontSize=46&fontColor=ecfdf8&fontAlignY=40&desc=6%2C367%20files.%20Static%20pages.%20No%20waiting%20room.&descSize=17&descAlignY=62&animation=twinkling" alt="ICSE Resources" width="100%">
